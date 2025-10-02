@@ -1,5 +1,5 @@
 import { useEffect,useState } from "react";
-import AdminNav from "../components/adminNav"
+import AdminNav from "../components/AdminNav";
 import useAuth from "../hooks/useAuth"
 import Alerta from "../components/Alerta";
 
